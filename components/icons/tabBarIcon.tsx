@@ -1,5 +1,5 @@
 import { View } from 'react-native';
-import { HomeIcon, TrophyIcon, UserCircleIcon } from 'react-native-heroicons/outline';
+import { HomeIcon, TrophyIcon, UserCircleIcon } from 'react-native-heroicons/solid';
 
 export default function TabBarIcon({ color, icon, size }: { color: string, icon: string, size: number }) {
   let tabIcon;

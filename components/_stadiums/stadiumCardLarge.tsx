@@ -1,10 +1,11 @@
-import { Image, Text, View } from "react-native";
+import { router } from 'expo-router';
+import { Image, Pressable, Text, View } from "react-native";
 import { FlagIcon, MapPinIcon, StarIcon as StarIconOutline, UserGroupIcon } from 'react-native-heroicons/outline';
 import { StarIcon as StarIconSolid } from 'react-native-heroicons/solid';
 
-export default function StadiumCardLarge({ name, team, city, capacity, league, score }: { name: string, team: string, city: string, capacity: number, league: string, score: number }) {
+export default function StadiumCardLarge({ id, name, team, city, capacity, league, score }: { id: number, name: string, team: string, city: string, capacity: number, league: string, score: number }) {
   return (
-    <View className="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-[0px_1px_2px_0px_rgba(0,_0,_0,_0.05)]">
+    <Pressable className="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-[0px_1px_2px_0px_rgba(0,_0,_0,_0.05)]" onPress={() => router.navigate(`/${id}`)}>
       <View className="relative h-44 overflow-hidden">
         <Image source={require('@/dummydata/images/interior-YNdM3t_AFT.jpeg')} className="w-full h-full object-cover" />
         <View className="absolute top-3 right-3">
@@ -41,6 +42,6 @@ export default function StadiumCardLarge({ name, team, city, capacity, league, s
           </View>
         </View>
       </View>
-    </View>
+    </Pressable>
   );
 }

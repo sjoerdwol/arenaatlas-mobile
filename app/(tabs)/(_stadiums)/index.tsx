@@ -39,6 +39,7 @@ export default function Index() {
           data={stadiumsToDisplay}
           renderItem={({ item }) => (
             <StadiumCardLarge
+              id={item.id}
               name={item.name}
               team={item.team}
               city={item.city}
