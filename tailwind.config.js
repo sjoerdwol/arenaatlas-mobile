@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  // NOTE: Update this to include the paths to all files that contain Nativewind classes.
+  content: ["./app/**/*.{js,jsx,ts,tsx}", "./components/**/*.{js,jsx,ts,tsx}"],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {
+      colors: {
+        light: {
+          primary: '#07AA49',
+          secondary: '#002330',
+        }
+      },
+      fontFamily: {
+        ClashDisplay: ['ClashDisplay-Regular'],
+        ClashDisplayBold: ['ClashDisplay-Bold'],
+        ClashDisplayExtraLight: ['ClashDisplay-Extralight'],
+        ClashDisplayLight: ['ClashDisplay-Light'],
+        ClashDisplayMedium: ['ClashDisplay-Medium'],
+        ClashDisplaySemiBold: ['ClashDisplay-Semibold'],
+      }
+    },
+  },
+  plugins: [],
+}
